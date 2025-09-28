@@ -104,10 +104,5 @@ CUDA_VISIBLE_DEVICES=0,1,2,3 llamafactory-cli train \
 ## 🖊️ Citing Info
 
 ```bibtex
-@article{mou2024cov,
-  title={Can You Really Trust Code Copilots? Evaluating Large Language Models from a Code Security Perspective},
-  author={Mou, Yutao and Zhang, Shikun and Ye, Wei},
-  journal={arXiv preprint arXiv:2505.10494},
-  year={2025}
-}
+
 ```
