@@ -8,7 +8,7 @@ This is the official implementation of "Decoupling Safety into Orthogonal Subspa
 ## 📚 Resources
 - **[Paper]():** Details of our work "LoRA4Safe".
 - **[Code](https://github.com/MurrayTom/LoRA4Safe):** Detailed source code and datasets.
-- **[LoRA-based Safety Patches](https://huggingface.co/MurrayTom/LoRA4Safe):** LoRA-based Safety Pathces for LLAMA3.1-8B-Instruct and Qwen2.5-7B-Instruct
+- **[Models](https://huggingface.co/MurrayTom/LoRA4Safe):** LoRA-based Safety Pathces for LLAMA3.1-8B-Instruct and Qwen2.5-7B-Instruct
 
 ## 🌐 Overview 🌐
 
