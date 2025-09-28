@@ -16,7 +16,7 @@ In this work, we show that LoRA-based Refusal-training enables performance-prese
 
 <div align="center">
 
-<img src="assets/intro2.png" alt="Real-World Demand: Multi-Functional Code Copilots"/>
+<img src="assets/method.png" alt=""/>
 
 </div>
 
