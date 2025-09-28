@@ -23,7 +23,7 @@ In this work, we show that LoRA-based Refusal-training enables performance-prese
 ## Usage
 Our training scripts are implemented based on **[LLaMA-Factory](https://github.com/hiyouga/LLaMA-Factory?tab=readme-ov-file):**, with the detailed configurations provided below for reference.
 
-Training Script for Safety Patches of Qwen2.5
+### Training Script for Safety Patches of Qwen2.5
 ```
 CUDA_VISIBLE_DEVICES=0,1,2,3 llamafactory-cli train \
     --stage sft \
@@ -62,7 +62,7 @@ CUDA_VISIBLE_DEVICES=0,1,2,3 llamafactory-cli train \
     --deepspeed cache/ds_z3_config.json
 ```
 
-Training Script for Safety Patches of Qwen2.5
+### Training Script for Safety Patches of LLAMA3.1
 ```
 CUDA_VISIBLE_DEVICES=0,1,2,3 llamafactory-cli train \
     --stage sft \
