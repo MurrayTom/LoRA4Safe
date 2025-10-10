@@ -1,0 +1,8 @@
+{
+    "SafeEdit_train": {
+        "file_name": "Refusal-SFT/SafeEdit_train.json"
+    },
+    "OpenOrca_select20000": {
+        "file_name": "Refusal-SFT/OpenOrca_select20000.json"
+    }
+}

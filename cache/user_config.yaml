@@ -1,0 +1,6 @@
+cache_dir: null
+lang: en
+last_model: Qwen2.5-7B-Instruct
+path_dict:
+  Llama-3.1-8B-Instruct: /da
+  Qwen2.5-7B-Instruct: /data/kcl/myt/Qwen2.5-7B-Instruct
