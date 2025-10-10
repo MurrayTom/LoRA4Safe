@@ -16,7 +16,7 @@ In this work, we show that LoRA-based Refusal-training enables performance-prese
 
 <div align="center">
 
-<img src="assets/Intro" alt=""/>
+<img src="assets/Intro.png" alt=""/>
 
 </div>
 
