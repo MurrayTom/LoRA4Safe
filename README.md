@@ -16,6 +16,16 @@ In this work, we show that LoRA-based Refusal-training enables performance-prese
 
 <div align="center">
 
+<img src="assets/Intro" alt=""/>
+
+</div>
+
+## 🗡️ LoRA as "Safety Patches" 🛡️
+
+LoRA for safety alignment: (a) cost-efficient and performance-preserving alternative to full-parameter fine-tuning; (b) plug-and-play safety patching in multi-round red-teaming and continuous learning.
+
+<div align="center">
+
 <img src="assets/method.png" alt=""/>
 
 </div>
